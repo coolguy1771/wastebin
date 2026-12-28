@@ -47,7 +47,7 @@ services:
 
   # Grafana - Visualization
   grafana:
-    image: grafana/grafana:12.1.0@sha256:6ac590e7cabc2fbe8d7b8fc1ce9c9f0582177b334e0df9c927ebd9670469440f
+    image: grafana/grafana:13.4.1@sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7
     ports:
       - "3001:3000"  # Changed port to avoid conflict with wastebin
     environment:
